@@ -3810,7 +3810,7 @@
   }
   document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-slgo]");if(b)slGo(b.dataset.slgo)});
   function promoHtml(){
-    if(!FILMS)return "";
+    
     return '<aside class="promo card pad"><h3>'+tr("Zobacz, jak to działa")+' <span class="meta">(25 s)</span></h3>'+
       '<button type="button" class="promobtn" id="promoPlay" aria-label="'+tr("Odtwórz film o aplikacji dla salonów")+'"><img src="film-dla-salonow.jpg?v=2" alt="" width="360" height="640" loading="lazy"><span class="promoplay" aria-hidden="true">▶</span></button>'+'</aside>';
   }
