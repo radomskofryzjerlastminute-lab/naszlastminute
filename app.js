@@ -8,16 +8,16 @@
   "en": "Nasz Last Minute: free slots – beauty & health"
  },
  "desc": {
-  "pl": "Wolne terminy last minute w Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, masaż, stomatolog. Zadzwoń do salonu i płać na miejscu.",
-  "en": "Last-minute free appointments for hair, beauty and health in Ustka and the surrounding area."
+  "pl": "Wolne terminy last minute w Słupsku, Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, masaż, stomatolog. Zadzwoń do salonu i płać na miejscu.",
+  "en": "Last-minute free appointments for hair, beauty and health in Słupsk, Ustka and the surrounding area."
  },
  "brand": {
   "pl": "Nasz<br>Last Minute",
   "en": "Nasz<br>Last Minute"
  },
  "tagline": {
-  "pl": "Wolne terminy na dziś i jutro<br>w Ustce i okolicach",
-  "en": "Free appointments for today and tomorrow<br>in Ustka and nearby"
+  "pl": "Wolne terminy na dziś i jutro<br>w Słupsku, Ustce i okolicach",
+  "en": "Free appointments for today and tomorrow<br>in Słupsk, Ustka and nearby"
  },
  "modeC": {
   "pl": "Dla klientów",
@@ -52,8 +52,8 @@
   "en": "Free slots&nbsp;–<br><span class=\"hl\">beauty &amp; health</span>"
  },
  "small": {
-  "pl": "Ustka i okolice. Wybierz usługę, zadzwoń do salonu i płać na miejscu.",
-  "en": "Ustka and nearby. Choose a service, call the salon and pay on site."
+  "pl": "Słupsk, Ustka i okolice. Wybierz usługę, zadzwoń do salonu i płać na miejscu.",
+  "en": "Słupsk, Ustka and nearby. Choose a service, call the salon and pay on site."
  },
  "town": {
   "pl": "uroda i zdrowie",
@@ -215,7 +215,7 @@
  "Jedna rozmowa w fotelu i salon już wie": "One chat in the chair and your salon knows",
  "Film: klientka pokazuje aplikację fryzjerce": "Video: a client shows the app to her hairdresser",
  "Nasz Last Minute": "Nasz Last Minute",
- "Zobacz aplikację z wolnymi terminami: fryzjer, uroda i zdrowie w Ustce i okolicach. Może dodasz w niej swój salon?": "Check out this app with free appointments for hair, beauty and health in Ustka and nearby. Maybe you would like to add your salon?",
+ "Zobacz aplikację z wolnymi terminami: fryzjer, uroda i zdrowie w Słupsku, Ustce i okolicach. Może dodasz w niej swój salon?": "Check out this app with free appointments for hair, beauty and health in Słupsk, Ustka and nearby. Maybe you would like to add your salon?",
  "Link skopiowany. Wklej go w wiadomości do salonu.": "Link copied. Paste it in a message to the salon.",
  "Link do aplikacji: ": "App link: ",
  "Brak terminów na {0}. Wybierz „Wszystkie”.": "No appointments for {0}. Choose “All”.",
@@ -484,7 +484,7 @@
  "W zakładce „Rezerwacje” włączasz przyjmowanie rezerwacji przez aplikację. Klient wysyła prośbę (widzisz tylko jego pseudonim), a termin od razu znika z listy. Przy „Wolnych godzinach” klient wybiera usługę z Twojego cennika i godzinę – zajęty jest tylko ten kawałek, reszta zostaje wolna, a po odrzuceniu lub odwołaniu czas wraca do okienka. Potwierdź albo odrzuć ją w ciągu 30 minut – inaczej wygaśnie i termin wróci na listę (prośby z wieczoru i nocy czekają do rana). Powiadomienia o nowych prośbach przychodzą na telefon, gdy powiadomienia są włączone (dzwonek u góry ekranu). Gdy odwołasz wizytę albo zwolnisz lub usuniesz zarezerwowany termin, klient dostanie powiadomienie. Klient może mieć naraz najwyżej 2 rezerwacje w jednej branży (4 łącznie) – dotyczy to także wizyt z „Klienci szukają”.": "In the “Bookings” tab you turn on in-app bookings. A customer sends a request (you only see their nickname) and the slot disappears from the list right away. For “Free hours” the customer picks a service from your price list and a time – only that part is taken, the rest stays free, and after a decline or cancellation the time returns to the window. Confirm or decline within 30 minutes – otherwise it expires and the slot returns to the list (evening and night requests wait until morning). New request notifications arrive on your phone when notifications are on (bell at the top of the screen). If you cancel a visit or free or delete a booked slot, the customer is notified. A client can have at most 2 bookings in one category at a time (4 in total) – this also covers visits from “Clients looking”.",
  "Kosmetyka, paznokcie, brwi i rzęsy. Zadzwoń do salonu i płać na miejscu.": "Beautician, nails, brows and lashes. Call the salon and pay on site.",
  "Fryzjer i barber: strzyżenie, koloryzacja, broda. Zadzwoń do salonu i płać na miejscu.": "Hairdresser and barber: haircuts, colouring, beard. Call the salon and pay on site.",
- "Ustka i okolice": "Ustka and nearby",
+ "Słupsk, Ustka i okolice": "Słupsk, Ustka and nearby",
  "brak terminów": "no slots",
  "Wszystkie usługi": "All services",
  "Przymierz makijaż i paznokcie": "Try on make-up and nails",
@@ -840,7 +840,7 @@
  "Adres": "Address",
  "ul. Przykładowa 1, Miejscowość": "Example St 1, Town",
  "Telefon": "Phone",
- "Wpisz ulicę, numer i miejscowość po przecinku, np. Główna 5, Rowy. Bez miejscowości przyjmujemy Ustkę.": "Enter the street, number and town after a comma, e.g. Główna 5, Rowy. Without a town we assume Ustka.",
+ "Wpisz ulicę, numer i miejscowość po przecinku, np. Główna 5, Rowy. Miejscowość jest potrzebna, np. Słupsk albo Ustka.": "Enter the street, number and town after a comma, e.g. Główna 5, Rowy. The town is required, e.g. Słupsk or Ustka.",
  "Opis": "Description",
  "Link do mapy": "Map link",
  "Utwórz link z adresu": "Create link from address",
@@ -1026,7 +1026,7 @@
  "np. koloryzacja, manicure, nazwa salonu": "e.g. colouring, manicure, salon name",
  "Rodzaj salonu": "Type of salon",
  "Kolejność wg odległości od Ciebie.": "Sorted by distance from you.",
- "Kolejność wg odległości od centrum Ustki.": "Sorted by distance from Ustka centre.",
+ "Kolejność wg odległości od centrum Słupska lub Ustki.": "Sorted by distance from the centre of Słupsk or Ustka.",
  "Nie znaleziono salonów dla wybranych filtrów.": "No salons match the selected filters.",
  "Wyczyść filtry": "Clear filters",
  "Pokaż profil": "Show profile",
@@ -1076,7 +1076,7 @@
    "Ukryty – tylko z Twojego linku i kodu QR": "Hidden – only via your link and QR code",
    "Publiczny – na wspólnej liście": "Public – on the shared list",
    "skala 100% · 9,2 × 13,2 cm": "100% scale · 9.2 × 13.2 cm",
-   "Ulica, numer i miejscowość po przecinku. Bez miejscowości przyjmujemy Ustkę.": "Street, number and town separated by a comma. Without a town we assume Ustka.",
+   "Ulica, numer i miejscowość po przecinku. Miejscowość jest potrzebna, np. Słupsk albo Ustka.": "Street, number and town separated by a comma. The town is required, e.g. Słupsk or Ustka.",
    "Główna 5, Rowy": "Główna 5, Rowy",
    "Salon widoczny w dni otwarcia, nawet bez terminów.": "Your salon shows on open days, even without slots.",
    "zapisuje się samo": "saves automatically",
@@ -1375,7 +1375,8 @@
   function setNames(){DAYS=[];for(var i=0;i<NDAYS;i++)DAYS.push(i===0?tr("Dziś"):i===1?tr("Jutro"):dayShort(i));WD=[tr("Poniedziałek"),tr("Wtorek"),tr("Środa"),tr("Czwartek"),tr("Piątek"),tr("Sobota"),tr("Niedziela")]}
   setNames();
   var PLACES=[
-    {k:"centrum",n:"Centrum",lat:54.5805,lng:16.8614}
+    {k:"centrum",n:"Słupsk",lat:54.4641,lng:17.0285},
+    {k:"ustka",n:"Ustka",lat:54.5805,lng:16.8614}
   ];
 
   /* ---------- stan ---------- */
@@ -1463,23 +1464,24 @@
     return 2*R*Math.asin(Math.sqrt(a));
   }
   function dist(lat,lng){return user?hav(user.lat,user.lng,lat,lng):null}
-  /* położenie salonu z adresu (OpenStreetMap Nominatim); tylko okolice Ustki */
+  /* położenie salonu z adresu (OpenStreetMap Nominatim); tylko okolice Słupska i Ustki */
   async function geoQuery(q){
     var tm=null;
     try{
       var ctrl=new AbortController();tm=setTimeout(function(){ctrl.abort()},9000);
-      var r=await fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=pl&accept-language="+LANG+"&viewbox=16.20,54.95,17.55,54.20&q="+encodeURIComponent(q),{headers:{"Accept":"application/json"},signal:ctrl.signal});
+      var r=await fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=pl&accept-language="+LANG+"&viewbox=16.20,54.95,17.75,54.10&q="+encodeURIComponent(q),{headers:{"Accept":"application/json"},signal:ctrl.signal});
       if(!r.ok)return null;
       var j=await r.json();if(!j||!j.length)return null;
       var lat=parseFloat(j[0].lat),lng=parseFloat(j[0].lon);
       if(isNaN(lat)||isNaN(lng))return null;
-      if(hav(lat,lng,PLACES[0].lat,PLACES[0].lng)>40)return null;
+      if(centerDist(lat,lng)>40)return null;
       return {lat:lat,lng:lng};
     }catch(e){return null}
     finally{clearTimeout(tm)}
   }
-  /* położenie salonu z adresu (OpenStreetMap Nominatim): Ustka i okolice (do 40 km) */
+  /* położenie salonu z adresu (OpenStreetMap Nominatim): Słupsk, Ustka i okolice (do 40 km) */
   async function geocode(addr){
+    if(!hasTown(addr))return null;
     var full=withCity(addr),g=await geoQuery(full);
     if(g)return g;
     var i=full.lastIndexOf(",");
@@ -1541,7 +1543,8 @@
     var s=n.toLowerCase().replace(/[ąćęłńóśźż]/g,function(c){return m[c]}).replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40);
     return s||"salon";
   }
-  function withCity(a){a=String(a||"").trim();if(!a)return "Ustka";return(a.indexOf(",")>=0||/ust[kc]/i.test(a))?a:a+", Ustka"}
+  function withCity(a){a=String(a||"").trim();return a||"Słupsk, Ustka i okolice"}
+  function hasTown(a){a=String(a||"").trim();return a.indexOf(",")>=0||!/\d/.test(a)||/(^|\s)(s[łl]upsk|ustka)$/i.test(a)}
   /* tylko linki http(s) – blokada „javascript:” i podobnych */
   function safeHref(u){u=String(u||"").trim();return /^https?:\/\/[^\s"'<>]+$/i.test(u)?u:""}
   function mapLink(a){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(withCity(a))}
@@ -1679,9 +1682,9 @@
     }
     var bk=b&&b!=="inne"?b:"";
     if(bw)bw.innerHTML=bk?esc(catName(bk))+'<br>Last Minute':ST.brand[LANG];
-    if(tw)tw.innerHTML=bk?esc(tr("Ustka i okolice")):ST.town[LANG];
+    if(tw)tw.innerHTML=bk?esc(tr("Słupsk, Ustka i okolice")):ST.town[LANG];
     if(mk){if(markFry===null)markFry='<circle cx="20" cy="44" r="7"/><circle cx="44" cy="44" r="7"/><path d="M25 39 47 13M39 39 17 13"/>';mk.innerHTML=bk==="fryzjer"?markFry:'<g transform="translate(11 11) scale(1.75)" stroke-width="2.4">'+catIc(bk||"ogolne")+'</g>'}
-    document.title=s?s.name+" – "+brandName(bk):bk?brandName(bk)+" Ustka – "+tr("wolne terminy"):ST.title[LANG];
+    document.title=s?s.name+" – "+brandName(bk):bk?brandName(bk)+" – "+tr("wolne terminy"):ST.title[LANG];
     var ak=bk||(wait?"wait":"ogolne");
     if(ak!==artKey){artKey=ak;window.FLM_HERO=ak;if(window.FLM_STYLE&&window.FLM_STYLE.refresh)window.FLM_STYLE.refresh()}
   }
@@ -2929,7 +2932,7 @@
     b.replaceWith(v);v.addEventListener("ended",function(){if(v.isConnected)v.replaceWith(b)});var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});
   });
   async function shareApp(){
-    var url=location.origin+location.pathname,data={title:tr("Nasz Last Minute"),text:tr("Zobacz aplikację z wolnymi terminami: fryzjer, uroda i zdrowie w Ustce i okolicach. Może dodasz w niej swój salon?"),url:url};
+    var url=location.origin+location.pathname,data={title:tr("Nasz Last Minute"),text:tr("Zobacz aplikację z wolnymi terminami: fryzjer, uroda i zdrowie w Słupsku, Ustce i okolicach. Może dodasz w niej swój salon?"),url:url};
     try{
       if(navigator.share){await navigator.share(data);return}
       if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(url);toast(tr("Link skopiowany. Wklej go w wiadomości do salonu."));return}
@@ -3037,11 +3040,11 @@
     var hay=fold([s.name,s.address,s.desc].concat(catsOf(s).map(catName)).concat((s.services||[]).map(function(v){return v.name})).join(" "));
     return qq.split(/\s+/).every(function(w){return hay.indexOf(w)>=0});
   }
-  function catRef(){return user?{lat:user.lat,lng:user.lng}:{lat:PLACES[0].lat,lng:PLACES[0].lng}}
+  function centerDist(lat,lng){return Math.min.apply(null,PLACES.map(function(p){return hav(p.lat,p.lng,lat,lng)}))}
   function catSorted(){
-    var r=catRef();
+    
     return catSalons().filter(catMatch).map(function(s){
-      return {s:s,d:(s.lat!=null&&s.lng!=null)?hav(r.lat,r.lng,s.lat,s.lng):null};
+      return {s:s,d:(s.lat!=null&&s.lng!=null)?(user?hav(user.lat,user.lng,s.lat,s.lng):centerDist(s.lat,s.lng)):null};
     }).sort(function(a,b){
       if(a.d==null&&b.d==null)return a.s.name.localeCompare(b.s.name,"pl");
       if(a.d==null)return 1;if(b.d==null)return -1;
@@ -3057,7 +3060,7 @@
     var loc;
     if(locState==="ok")loc='<p class="locline">'+pin+'<span>'+tr("Kolejność wg odległości od Ciebie.")+' <button class="link" id="gps" type="button">'+tr("Odśwież")+'</button></span></p>';
     else if(locState==="loading")loc='<p class="locline">'+pin+'<span>'+tr("Ustalam Twoją lokalizację…")+'</span></p>';
-    else loc='<p class="locline">'+pin+'<span>'+tr("Kolejność wg odległości od centrum Ustki.")+' <button class="link" id="gps" type="button">'+tr("Pokaż odległość do salonów")+'</button></span></p>';
+    else loc='<p class="locline">'+pin+'<span>'+tr("Kolejność wg odległości od centrum Słupska lub Ustki.")+' <button class="link" id="gps" type="button">'+tr("Pokaż odległość do salonów")+'</button></span></p>';
     var chips='<div class="chips" role="group" aria-label="'+tr("Rodzaj salonu")+'"><button type="button" class="chip" data-ccat="all" aria-pressed="'+(catF==="all")+'">'+tr("Wszystkie")+'<span class="n">'+all.length+'</span></button>'+
       used.map(function(c){var n=all.filter(function(s){return catsOf(s).indexOf(c.k)>=0}).length;return '<button type="button" class="chip" data-ccat="'+c.k+'" aria-pressed="'+(catF===c.k)+'">'+chipIc(c.k)+esc(catName(c.k))+'<span class="n">'+n+'</span></button>'}).join("")+'</div>';
     return '<div class="panel">'+loc+
@@ -3376,7 +3379,7 @@
     var T1=P?"#fff":DEEP,T2=P?LAV:"#6B5B85",ACC=P?GOLD:GLOW;
     /* marka */
     var bn=brandName(cats[0]);
-    font(700,"",4.3);var bw=g.measureText(bn).width/k;font(500,"",2.5);var sub="wolne terminy w Ustce i okolicach",sw_=g.measureText(sub).width/k;
+    font(700,"",4.3);var bw=g.measureText(bn).width/k;font(500,"",2.5);var sub="wolne terminy w Słupsku, Ustce i okolicach",sw_=g.measureText(sub).width/k;
     var gw=9+3+Math.max(bw,sw_),gx=(W-gw)/2;
     g.fillStyle=GOLD;lblRR(g,X(gx),Y(5),9*k,9*k,2*k);g.fill();img(ic.brand,gx+1.6,6.6,5.8);
     g.textAlign="left";g.textBaseline="alphabetic";g.fillStyle=T1;font(700,"",4.3);g.fillText(bn,X(gx+12),Y(9.6));g.fillStyle=T2;font(500,"",2.5);g.fillText(sub,X(gx+12),Y(13.2));
@@ -3781,11 +3784,11 @@
       [slT("Mam już Booksy albo zapisy przez telefon.","I already use Booksy or phone bookings."),slT("Aplikacja nie zastępuje grafiku. Służy do szybkiego zapełniania okienek last minute i działa obok innych systemów.","The app does not replace your schedule. It fills last-minute gaps and works alongside other systems.")],
       [slT("Czy moi klienci nie trafią do konkurencji?","Won't my clients go to competitors?"),slT("Na Twoją prośbę włączymy tryb „Tylko dla moich klientów”. Wtedy Twoje terminy widzą wyłącznie osoby, które zeskanowały Twój kod QR.","On request we turn on “Only my clients”. Then only people who scanned your QR code see your slots.")],
       [slT("Jak klient umawia wizytę?","How does a client book?"),slT("Dzwoni albo pisze SMS jednym kliknięciem. Jeśli włączysz rezerwacje, prosi o termin w aplikacji, a Ty potwierdzasz. Płaci w salonie, jak zawsze.","They call or text with one tap. If you turn on bookings, they request the slot in the app and you confirm. They pay in the salon as always.")],
-      [slT("Ile salonów już korzysta?","How many salons use it?"),slT("Aplikacja dopiero startuje w Ustce. Pierwsze salony są najbardziej widoczne.","The app is just starting in Ustka. The first salons are the most visible.")],
+      [slT("Ile salonów już korzysta?","How many salons use it?"),slT("Aplikacja dopiero startuje w Słupsku i Ustce. Pierwsze salony są najbardziej widoczne.","The app is just starting in Słupsk and Ustka. The first salons are the most visible.")],
       [slT("Czy mogę zrezygnować?","Can I quit?"),slT("Tak, w każdej chwili. Na Twoją prośbę usuniemy konto razem z danymi salonu.","Yes, any time. On request we delete the account together with the salon's data.")],
-      [slT("Kto może dołączyć?","Who can join?"),slT("Fryzjerzy i barberzy, kosmetyczki, stylistki paznokci, brwi i rzęs, gabinety masażu i gabinety stomatologiczne z Ustki i okolic.","Hairdressers and barbers, beauticians, nail, brow and lash stylists, massage and dental practices from Ustka and the area.")]
+      [slT("Kto może dołączyć?","Who can join?"),slT("Fryzjerzy i barberzy, kosmetyczki, stylistki paznokci, brwi i rzęs, gabinety masażu i gabinety stomatologiczne ze Słupska, Ustki i okolic.","Hairdressers and barbers, beauticians, nail, brow and lash stylists, massage and dental practices from Słupsk, Ustka and the area.")]
     ];
-    var h='<section class="sl-hero"><p class="sl-kick">'+slT("Dla salonów z Ustki i okolic","For salons in Ustka and the area")+'</p>'+
+    var h='<section class="sl-hero"><p class="sl-kick">'+slT("Dla salonów ze Słupska, Ustki i okolic","For salons in Słupsk, Ustka and the area")+'</p>'+
       '<h2>'+slT("Pusty fotel? Zapełnij go w 30 sekund","Empty chair? Fill it in 30 seconds")+'</h2>'+
       '<p class="sl-sub">'+slT("Wpisz wolny termin – klienci z okolicy od razu dostaną powiadomienie.","Add a free slot – nearby clients get a notification right away.")+'</p>'+
       slDemandHtml()+'<div class="sl-btns"><button class="btn sl-main" type="button" data-slgo="register">'+slT("Załóż konto za darmo","Create a free account")+'</button><button class="btn ghost sl-sec" type="button" data-slgo="film">'+slT("Zobacz, jak to działa","See how it works")+'</button></div>'+
@@ -4144,7 +4147,7 @@
     v.innerHTML='<h2>'+tr("Profil salonu")+'</h2><p class="sub">'+tr("To widzą klienci.")+'</p><div class="list">'+'<div id="linkCard">'+linkCardHtml(s)+'</div>'+(s.approved===false?'':qlCardHtml())+logoBoxHtml(s)+photoBoxHtml(s)+
     '<form id="profForm" class="card pad" novalidate><h3 style="margin-bottom:12px">'+tr("Dane salonu")+'</h3>'+
       '<div class="field"><label class="f" for="pn">'+tr("Nazwa salonu")+'</label><input id="pn" value="'+esc(s.name)+'"></div>'+catPick("pc_",catsOf(s))+
-      '<div class="two"><div class="field"><label class="f" for="pa">'+tr("Adres")+tipB(tr("Ulica, numer i miejscowość po przecinku. Bez miejscowości przyjmujemy Ustkę."))+'</label><input id="pa" maxlength="200" value="'+esc(s.address)+'" placeholder="'+tr("Główna 5, Rowy")+'"></div>'+
+      '<div class="two"><div class="field"><label class="f" for="pa">'+tr("Adres")+tipB(tr("Ulica, numer i miejscowość po przecinku. Miejscowość jest potrzebna, np. Słupsk albo Ustka."))+'</label><input id="pa" maxlength="200" value="'+esc(s.address)+'" placeholder="'+tr("Główna 5, Rowy")+'"></div>'+
       '<div class="field"><label class="f" for="pt">'+tr("Telefon")+'</label><input id="pt" inputmode="tel" maxlength="30" value="'+esc(s.phone)+'" placeholder="500 100 200"></div></div>'+
       '<div class="field"><label class="f" for="pd">'+tr("Opis")+'</label><textarea id="pd" rows="4" maxlength="400">'+esc(s.desc)+'</textarea></div>'+
       '<div class="field"><label class="f" for="pm">'+tr("Link do mapy")+'</label><input id="pm" maxlength="600" value="'+esc(s.mapUrl)+'" placeholder="https://maps.google.com/..."><p class="hint"><button class="link" id="mapGen" type="button">'+tr("Utwórz link z adresu")+'</button></p></div>'+

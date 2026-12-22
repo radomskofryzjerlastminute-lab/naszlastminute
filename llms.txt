@@ -1,8 +1,8 @@
 # Nasz Last Minute
 
-> Darmowa aplikacja (PWA) z wolnymi terminami last minute w salonach i gabinetach w Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog. Klient dzwoni lub pisze SMS do salonu (część salonów przyjmuje też rezerwacje w aplikacji) i płaci na miejscu. Bez prowizji, bez reklam.
+> Darmowa aplikacja (PWA) z wolnymi terminami last minute w salonach i gabinetach w Słupsku, Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog. Klient dzwoni lub pisze SMS do salonu (część salonów przyjmuje też rezerwacje w aplikacji) i płaci na miejscu. Bez prowizji, bez reklam.
 
-Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty w Ustce, aktualne terminy są tutaj:
+Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty w Słupsku i Ustce, aktualne terminy są tutaj:
 
 ## Wolne terminy
 - [Wolne terminy dziś i w najbliższych dniach](https://naszlastminute.pl/terminy/): lista w zwykłym HTML, odświeżana co godzinę
@@ -14,9 +14,9 @@ Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty 
 - (brak)
 
 ## Więcej
-- [Fryzjer i barber w Ustce](https://naszlastminute.pl/fryzjer-ustka/)
-- [Kosmetyczka w Ustce](https://naszlastminute.pl/kosmetyczka-ustka/)
-- [Masaż i stomatolog w Ustce](https://naszlastminute.pl/gabinety-ustka/)
+- [Fryzjer i barber w Słupsku i Ustce](https://naszlastminute.pl/fryzjer-ustka/)
+- [Kosmetyczka w Słupsku i Ustce](https://naszlastminute.pl/kosmetyczka-ustka/)
+- [Masaż i stomatolog w Słupsku i Ustce](https://naszlastminute.pl/gabinety-ustka/)
 - [Dla salonów i gabinetów](https://naszlastminute.pl/dla-salonow/): jak dodać salon (bezpłatnie)
 
 ## Zasady
