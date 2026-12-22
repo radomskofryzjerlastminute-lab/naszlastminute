@@ -189,7 +189,7 @@ ${ld.map(o => `<script type="application/ld+json">${ldJson(o)}</script>`).join("
 <main><div class="wrap">${body}</div></main>
 <footer><div class="wrap">
 <p><b>Nasz Last Minute</b> – darmowa aplikacja z wolnymi terminami salonów i gabinetów ze Słupska, Ustki i okolic. Rezerwujesz telefonicznie, SMS-em albo w aplikacji, płacisz na miejscu.</p>
-<p><a href="/terminy/">Wolne terminy</a> · <a href="/">Aplikacja</a> · <a href="/fryzjer-ustka/">Fryzjer</a> · <a href="/kosmetyczka-ustka/">Kosmetyczka</a> · <a href="/gabinety-ustka/">Masaż i stomatolog</a> · <a href="/dla-salonow/">Dla salonów i gabinetów</a></p>
+<p><a href="/terminy/">Wolne terminy</a> · <a href="/">Aplikacja</a> · <a href="/fryzjer-slupsk-ustka/">Fryzjer</a> · <a href="/kosmetyczka-slupsk-ustka/">Kosmetyczka</a> · <a href="/gabinety-slupsk-ustka/">Masaż i stomatolog</a> · <a href="/dla-salonow/">Dla salonów i gabinetów</a></p>
 <p>Kontakt: <a href="mailto:${MAIL}">${MAIL}</a></p>
 </div></footer>
 </body>
@@ -242,19 +242,19 @@ const ORG = { "@type": "Organization", name: "Nasz Last Minute", url: SITE + "/"
 
 /* ---- /terminy/ i strony branż /terminy/<grupa>/ ---- */
 const GROUP_PAGES = {
-  fryzjer: { name: "Fryzjer i barber", short: "Fryzjer i barber", seo: "/fryzjer-ustka/",
+  fryzjer: { name: "Fryzjer i barber", short: "Fryzjer i barber", seo: "/fryzjer-slupsk-ustka/",
     title: "Fryzjer i barber Słupsk i Ustka – wolne terminy dziś | Nasz Last Minute",
     h1: "Fryzjer i barber w Słupsku i Ustce – wolne terminy",
     lead: "Wolne terminy u fryzjerów i barberów ze Słupska, Ustki i okolic: strzyżenie, koloryzacja, modelowanie, broda." },
-  uroda: { name: "Kosmetyczka, paznokcie, brwi i rzęsy", short: "Kosmetyczka i paznokcie", seo: "/kosmetyczka-ustka/",
+  uroda: { name: "Kosmetyczka, paznokcie, brwi i rzęsy", short: "Kosmetyczka i paznokcie", seo: "/kosmetyczka-slupsk-ustka/",
     title: "Kosmetyczka Słupsk i Ustka – paznokcie, brwi, rzęsy: wolne terminy dziś | Nasz Last Minute",
     h1: "Kosmetyczka, paznokcie, brwi i rzęsy w Słupsku i Ustce – wolne terminy",
     lead: "Wolne terminy u kosmetyczek i stylistek paznokci ze Słupska, Ustki i okolic: zabiegi na twarz, manicure, pedicure, brwi i rzęsy." },
-  masaz: { name: "Masaż", short: "Masaż", seo: "/gabinety-ustka/",
+  masaz: { name: "Masaż", short: "Masaż", seo: "/gabinety-slupsk-ustka/",
     title: "Masaż Słupsk i Ustka – wolne terminy dziś | Nasz Last Minute",
     h1: "Masaż w Słupsku i Ustce – wolne terminy",
     lead: "Wolne terminy w gabinetach masażu ze Słupska, Ustki i okolic." },
-  stomatolog: { name: "Stomatolog", short: "Stomatolog", seo: "/gabinety-ustka/",
+  stomatolog: { name: "Stomatolog", short: "Stomatolog", seo: "/gabinety-slupsk-ustka/",
     title: "Stomatolog Słupsk i Ustka – wolne terminy dziś | Nasz Last Minute",
     h1: "Stomatolog w Słupsku i Ustce – wolne terminy",
     lead: "Wolne terminy u stomatologów ze Słupska, Ustki i okolic. Cenę ustalisz w gabinecie." }
@@ -420,9 +420,9 @@ ${groupsWithSalons.map(k => `- [${GROUP_PAGES[k].name} – wolne terminy](${SITE
 ${salons.map(s => `- [${s.name.replace(/[\[\]]/g, "")}](${salonUrl(s)}): ${catsOf(s).map(c => CATS[c]).join(", ")}${s.address ? ", " + cut(s.address, 80) : ""}`).join("\n") || "- (brak)"}
 
 ## Więcej
-- [Fryzjer i barber w Słupsku i Ustce](${SITE}/fryzjer-ustka/)
-- [Kosmetyczka w Słupsku i Ustce](${SITE}/kosmetyczka-ustka/)
-- [Masaż i stomatolog w Słupsku i Ustce](${SITE}/gabinety-ustka/)
+- [Fryzjer i barber w Słupsku i Ustce](${SITE}/fryzjer-slupsk-ustka/)
+- [Kosmetyczka w Słupsku i Ustce](${SITE}/kosmetyczka-slupsk-ustka/)
+- [Masaż i stomatolog w Słupsku i Ustce](${SITE}/gabinety-slupsk-ustka/)
 - [Dla salonów i gabinetów](${SITE}/dla-salonow/): jak dodać salon (bezpłatnie)
 
 ## Zasady
