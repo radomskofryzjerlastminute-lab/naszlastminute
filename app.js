@@ -1692,7 +1692,7 @@
   }
   /* kafelek z reklamą (Kasia i Ania) na stronie głównej: film odtwarza się dopiero po dotknięciu */
   function adTileHtml(){
-    if(!FILMS||mySlug||mode!=="client")return "";
+    if(mySlug||mode!=="client")return "";
     return '<div class="adtile"><button type="button" class="adbtn" data-adfilm="1"><img src="film-szukam-terminu-reklama.jpg" alt="" width="72" height="128" loading="lazy"><span class="adt"><b>'+esc(tr("Kasia znalazła termin jednym dotknięciem"))+'</b><small>'+esc(tr("Zobacz, jak działa „Szukam terminu”"))+' · 36 s</small></span><span class="adplay" aria-hidden="true">▶</span></button></div>';
   }
   document.addEventListener("click",function(e){
@@ -2920,7 +2920,7 @@
     var z=ZG_FILMS[k];
     return '<div class="adtile zgtile"><button type="button" class="adbtn" data-zgfilm="'+k+'"><img src="'+z.f+'.jpg" alt="" width="72" height="128" loading="lazy"><span class="adt"><b>'+esc(tr(z.t))+'</b><small>'+esc(tr(z.d))+' · '+z.s+'</small></span><span class="adplay" aria-hidden="true">▶</span></button></div>';
   }
-  function zgTileHtml(){if(!FILMS)return "";return zgTile("1")+zgTile("2")}
+  function zgTileHtml(){return zgTile("2")}
   document.addEventListener("click",function(e){
     var b=e.target.closest&&e.target.closest("[data-zgfilm]");if(!b)return;
     var z=ZG_FILMS[b.getAttribute("data-zgfilm")];if(!z)return;
