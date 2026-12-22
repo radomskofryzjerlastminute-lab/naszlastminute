@@ -188,7 +188,7 @@ ${ld.map(o => `<script type="application/ld+json">${ldJson(o)}</script>`).join("
 <section class="hero"><div class="wrap">${hero}</div></section>
 <main><div class="wrap">${body}</div></main>
 <footer><div class="wrap">
-<p><b>Nasz Last Minute</b> – darmowa aplikacja z wolnymi terminami salonów i gabinetów z Ustki i okolic. Rezerwujesz telefonicznie, SMS-em albo w aplikacji, płacisz na miejscu.</p>
+<p><b>Nasz Last Minute</b> – darmowa aplikacja z wolnymi terminami salonów i gabinetów ze Słupska, Ustki i okolic. Rezerwujesz telefonicznie, SMS-em albo w aplikacji, płacisz na miejscu.</p>
 <p><a href="/terminy/">Wolne terminy</a> · <a href="/">Aplikacja</a> · <a href="/fryzjer-ustka/">Fryzjer</a> · <a href="/kosmetyczka-ustka/">Kosmetyczka</a> · <a href="/gabinety-ustka/">Masaż i stomatolog</a> · <a href="/dla-salonow/">Dla salonów i gabinetów</a></p>
 <p>Kontakt: <a href="mailto:${MAIL}">${MAIL}</a></p>
 </div></footer>
@@ -243,21 +243,21 @@ const ORG = { "@type": "Organization", name: "Nasz Last Minute", url: SITE + "/"
 /* ---- /terminy/ i strony branż /terminy/<grupa>/ ---- */
 const GROUP_PAGES = {
   fryzjer: { name: "Fryzjer i barber", short: "Fryzjer i barber", seo: "/fryzjer-ustka/",
-    title: "Fryzjer i barber Ustka – wolne terminy dziś | Nasz Last Minute",
-    h1: "Fryzjer i barber w Ustce – wolne terminy",
-    lead: "Wolne terminy u fryzjerów i barberów z Ustki i okolic: strzyżenie, koloryzacja, modelowanie, broda." },
+    title: "Fryzjer i barber Słupsk i Ustka – wolne terminy dziś | Nasz Last Minute",
+    h1: "Fryzjer i barber w Słupsku i Ustce – wolne terminy",
+    lead: "Wolne terminy u fryzjerów i barberów ze Słupska, Ustki i okolic: strzyżenie, koloryzacja, modelowanie, broda." },
   uroda: { name: "Kosmetyczka, paznokcie, brwi i rzęsy", short: "Kosmetyczka i paznokcie", seo: "/kosmetyczka-ustka/",
-    title: "Kosmetyczka Ustka – paznokcie, brwi, rzęsy: wolne terminy dziś | Nasz Last Minute",
-    h1: "Kosmetyczka, paznokcie, brwi i rzęsy w Ustce – wolne terminy",
-    lead: "Wolne terminy u kosmetyczek i stylistek paznokci z Ustki i okolic: zabiegi na twarz, manicure, pedicure, brwi i rzęsy." },
+    title: "Kosmetyczka Słupsk i Ustka – paznokcie, brwi, rzęsy: wolne terminy dziś | Nasz Last Minute",
+    h1: "Kosmetyczka, paznokcie, brwi i rzęsy w Słupsku i Ustce – wolne terminy",
+    lead: "Wolne terminy u kosmetyczek i stylistek paznokci ze Słupska, Ustki i okolic: zabiegi na twarz, manicure, pedicure, brwi i rzęsy." },
   masaz: { name: "Masaż", short: "Masaż", seo: "/gabinety-ustka/",
-    title: "Masaż Ustka – wolne terminy dziś | Nasz Last Minute",
-    h1: "Masaż w Ustce – wolne terminy",
-    lead: "Wolne terminy w gabinetach masażu z Ustki i okolic." },
+    title: "Masaż Słupsk i Ustka – wolne terminy dziś | Nasz Last Minute",
+    h1: "Masaż w Słupsku i Ustce – wolne terminy",
+    lead: "Wolne terminy w gabinetach masażu ze Słupska, Ustki i okolic." },
   stomatolog: { name: "Stomatolog", short: "Stomatolog", seo: "/gabinety-ustka/",
-    title: "Stomatolog Ustka – wolne terminy dziś | Nasz Last Minute",
-    h1: "Stomatolog w Ustce – wolne terminy",
-    lead: "Wolne terminy u stomatologów z Ustki i okolic. Cenę ustalisz w gabinecie." }
+    title: "Stomatolog Słupsk i Ustka – wolne terminy dziś | Nasz Last Minute",
+    h1: "Stomatolog w Słupsku i Ustce – wolne terminy",
+    lead: "Wolne terminy u stomatologów ze Słupska, Ustki i okolic. Cenę ustalisz w gabinecie." }
 };
 const groupCats = k => (GROUPS.find(g => g[0] === k) || [, , []])[2];
 const salonInGroup = (s, k) => catsOf(s).some(c => groupCats(k).includes(c));
@@ -294,16 +294,16 @@ function listPage(gk) {
   const crumbs = [{ "@type": "ListItem", position: 1, name: "Nasz Last Minute", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Wolne terminy", item: SITE + "/terminy/" }];
   if (gk) crumbs.push({ "@type": "ListItem", position: 3, name: G.name, item: SITE + path });
   const ld = [
-    { "@context": "https://schema.org", "@type": "WebPage", name: gk ? G.h1 : "Wolne terminy last minute w Ustce", url: SITE + path, inLanguage: "pl", isPartOf: { "@type": "WebSite", name: "Nasz Last Minute", url: SITE + "/" }, publisher: ORG },
+    { "@context": "https://schema.org", "@type": "WebPage", name: gk ? G.h1 : "Wolne terminy last minute w Słupsku i Ustce", url: SITE + path, inLanguage: "pl", isPartOf: { "@type": "WebSite", name: "Nasz Last Minute", url: SITE + "/" }, publisher: ORG },
     { "@context": "https://schema.org", "@type": "ItemList", name: gk ? `${G.name} – salony w Nasz Last Minute` : "Salony i gabinety w Nasz Last Minute", itemListElement: pick.map((s, i) => ({ "@type": "ListItem", position: i + 1, url: salonUrl(s), name: s.name })) },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs }
   ];
   const countTxt = count ? ` Teraz ${count} ${plural(count)}.` : "";
   stableWrite(gk ? `terminy/${gk}/index.html` : "terminy/index.html", page({
     path,
-    title: gk ? G.title : "Wolne terminy dziś w Ustce – fryzjer, kosmetyczka, masaż | Nasz Last Minute",
-    desc: gk ? cut(`${G.lead} Dziś i w najbliższych dniach. Zadzwoń, napisz SMS i płać na miejscu.`, 300) : "Wolne terminy last minute w Ustce i okolicach na dziś i najbliższe dni: fryzjer, barber, kosmetyczka, paznokcie, masaż, stomatolog. Zadzwoń, napisz SMS i płać na miejscu.",
-    hero: `<p class="crumb"><a href="/">Nasz Last Minute</a> › ${gk ? `<a href="/terminy/">Wolne terminy</a> › ${esc(G.short)}` : "Wolne terminy"}</p><h1>${esc(gk ? G.h1 : "Wolne terminy w Ustce")}</h1><p>${gk ? esc(G.lead) : "Dziś i w najbliższych dniach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog."}${countTxt}</p><p class="stamp">${stampHtml}</p>`,
+    title: gk ? G.title : "Wolne terminy dziś w Słupsku i Ustce – fryzjer, kosmetyczka, masaż | Nasz Last Minute",
+    desc: gk ? cut(`${G.lead} Dziś i w najbliższych dniach. Zadzwoń, napisz SMS i płać na miejscu.`, 300) : "Wolne terminy last minute w Słupsku, Ustce i okolicach na dziś i najbliższe dni: fryzjer, barber, kosmetyczka, paznokcie, masaż, stomatolog. Zadzwoń, napisz SMS i płać na miejscu.",
+    hero: `<p class="crumb"><a href="/">Nasz Last Minute</a> › ${gk ? `<a href="/terminy/">Wolne terminy</a> › ${esc(G.short)}` : "Wolne terminy"}</p><h1>${esc(gk ? G.h1 : "Wolne terminy w Słupsku i Ustce")}</h1><p>${gk ? esc(G.lead) : "Dziś i w najbliższych dniach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog."}${countTxt}</p><p class="stamp">${stampHtml}</p>`,
     body, ld
   }));
 }
@@ -327,7 +327,7 @@ for (const s of salons) {
   const services = (Array.isArray(s.services) ? s.services : []).filter(v => v && String(v.name || "").trim()).slice(0, 80);
   const hours = Array.isArray(s.hours) && s.hours.length === 7 ? s.hours : null;
   const catTxt = cats.map(c => CATS[c]).join(", ");
-  const desc = cut(`${s.name} – ${catTxt.toLowerCase()} w Ustce${s.address ? ", " + s.address : ""}. ${mine.length ? "Wolne terminy last minute: " + mine.slice(0, 3).map(x => `${dayLabel(x.date).replace(/^(Dziś|Jutro), .*/, "$1").replace(/ \d+ \S+$/, "")} ${x.time}`).join(", ") + "." : "Sprawdź wolne terminy."} Zadzwoń, napisz SMS i płać na miejscu.`, 300);
+  const desc = cut(`${s.name} – ${catTxt.toLowerCase()} w Słupsku i Ustce${s.address ? ", " + s.address : ""}. ${mine.length ? "Wolne terminy last minute: " + mine.slice(0, 3).map(x => `${dayLabel(x.date).replace(/^(Dziś|Jutro), .*/, "$1").replace(/ \d+ \S+$/, "")} ${x.time}`).join(", ") + "." : "Sprawdź wolne terminy."} Zadzwoń, napisz SMS i płać na miejscu.`, 300);
   let body = "";
   body += `<div class="card"><div class="head">${logo ? `<img class="logo" src="${esc(logo)}" alt="Logo ${esc(s.name)}" width="72" height="72">` : ""}<div><div><b>${esc(catTxt)}</b></div>${s.address ? `<div>${esc(s.address)}${mapUrl ? ` · <a href="${esc(mapUrl)}" rel="nofollow noopener">mapa</a>` : ""}</div>` : ""}${tel ? `<div>Telefon: <a href="tel:${esc(tel)}">${esc(s.phone)}</a></div>` : ""}</div></div>`
     + `<div class="slot" style="border:0;padding:10px 0 0;grid-template-columns:1fr"><div class="act" style="grid-column:1">${tel ? `<a class="btn s" href="tel:${esc(tel)}">Zadzwoń</a><a class="btn s o" href="sms:${esc(tel)}">SMS</a>` : ""}<a class="btn s o" href="${esc(appUrl(s))}">${s.booking ? "Zarezerwuj w aplikacji" : "Otwórz w aplikacji"}</a></div></div></div>`;
@@ -343,24 +343,24 @@ for (const s of salons) {
   if (hours) body += `<h2>Godziny otwarcia</h2><table><tbody>${hours.map((h, i) => `<tr><th scope="row">${DAY_NAMES[i].charAt(0).toUpperCase() + DAY_NAMES[i].slice(1)}</th><td>${h && !h.closed && h.from && h.to ? esc(h.from + "–" + h.to) : "nieczynne"}</td></tr>`).join("")}</tbody></table>`;
   if (services.length) body += `<h2>Usługi${noPrice(s) ? "" : " i ceny"}</h2><table><tbody>${services.map(v => `<tr><td>${esc(svcName(v.name))}${+v.dur ? ` <span class="meta">· ${+v.dur} min</span>` : ""}</td>${noPrice(s) ? "" : `<td>${esc((v.pm || "exact") === "ask" || v.price == null ? "cena w salonie" : pz(v.price, v.pm))}</td>`}</tr>`).join("")}</tbody></table>`;
   if (photos.length) body += `<h2>Zdjęcia</h2><div class="gal">${photos.map((u, i) => `<img src="${esc(u)}" alt="${esc(s.name)} – zdjęcie ${i + 1}" loading="lazy" decoding="async">`).join("")}</div>`;
-  body += `<p style="margin-top:28px"><a href="/terminy/">← Wszystkie wolne terminy w Ustce</a></p>`;
+  body += `<p style="margin-top:28px"><a href="/terminy/">← Wszystkie wolne terminy w Słupsku i Ustce</a></p>`;
 
   const biz = {
     "@context": "https://schema.org", "@type": SCHEMA_TYPE[cats[0]] || "HealthAndBeautyBusiness", "@id": salonUrl(s) + "#salon",
     name: s.name, url: salonUrl(s), description: s.description ? cut(s.description, 500) : undefined,
     telephone: s.phone || undefined, image: photos.length ? photos.slice(0, 3) : (logo ? [logo] : undefined), logo: logo || undefined,
-    address: s.address ? { "@type": "PostalAddress", streetAddress: s.address, addressLocality: /ust[kc]/i.test(s.address) ? "Ustka" : undefined, addressCountry: "PL" } : undefined,
+    address: s.address ? { "@type": "PostalAddress", streetAddress: s.address, addressLocality: (m => m ? (/^u/i.test(m[2]) ? "Ustka" : "Słupsk") : undefined)(s.address.match(/(^|[\s,])(s[łl]upsk|ustka)\s*$/i)), addressCountry: "PL" } : undefined,
     geo: (typeof s.lat === "number" && typeof s.lng === "number") ? { "@type": "GeoCoordinates", latitude: s.lat, longitude: s.lng } : undefined,
-    hasMap: mapUrl || undefined, areaServed: "Ustka",
+    hasMap: mapUrl || undefined, areaServed: ["Słupsk", "Ustka"],
     openingHoursSpecification: hours ? hours.map((h, i) => (h && !h.closed && h.from && h.to) ? { "@type": "OpeningHoursSpecification", dayOfWeek: "https://schema.org/" + ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"][i], opens: h.from, closes: h.to } : null).filter(Boolean) : undefined,
     potentialAction: { "@type": "ReserveAction", target: appUrl(s) }
   };
   const crumb = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Nasz Last Minute", item: SITE + "/" }, { "@type": "ListItem", position: 2, name: "Wolne terminy", item: SITE + "/terminy/" }, { "@type": "ListItem", position: 3, name: s.name, item: salonUrl(s) }] };
   stableWrite(`salon/${s.slug}/index.html`, page({
     path: `/salon/${s.slug}/`,
-    title: `${s.name} – ${catTxt}, Ustka: wolne terminy | Nasz Last Minute`,
+    title: `${s.name} – ${catTxt}, Słupsk i Ustka: wolne terminy | Nasz Last Minute`,
     desc, ogImg: photos[0] || logo || null,
-    hero: `<p class="crumb"><a href="/">Nasz Last Minute</a> › <a href="/terminy/">Wolne terminy</a> › ${esc(s.name)}</p><h1>${esc(s.name)}</h1><p>${esc(catTxt)} · Ustka i okolice</p>`,
+    hero: `<p class="crumb"><a href="/">Nasz Last Minute</a> › <a href="/terminy/">Wolne terminy</a> › ${esc(s.name)}</p><h1>${esc(s.name)}</h1><p>${esc(catTxt)} · Słupsk, Ustka i okolice</p>`,
     body, ld: [JSON.parse(JSON.stringify(biz)), crumb]
   }));
 }
@@ -377,7 +377,7 @@ if (fs.existsSync(sdir)) for (const d of fs.readdirSync(sdir)) {
 {
   const out = {
     name: "Nasz Last Minute – wolne terminy",
-    description: "Wolne terminy last minute w salonach i gabinetach z Ustki i okolic. Umawianie: telefon lub SMS do salonu, albo rezerwacja w aplikacji (gdy booking_in_app = true). Płatność na miejscu.",
+    description: "Wolne terminy last minute w salonach i gabinetach ze Słupska, Ustki i okolic. Umawianie: telefon lub SMS do salonu, albo rezerwacja w aplikacji (gdy booking_in_app = true). Płatność na miejscu.",
     generated_at: NOW.toISOString(),
     timezone: TZ,
     refresh: "co godzinę; najświeższe dane w aplikacji " + APP,
@@ -406,9 +406,9 @@ if (fs.existsSync(sdir)) for (const d of fs.readdirSync(sdir)) {
 /* ---- /llms.txt ---- */
 stableWrite("llms.txt", `# Nasz Last Minute
 
-> Darmowa aplikacja (PWA) z wolnymi terminami last minute w salonach i gabinetach w Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog. Klient dzwoni lub pisze SMS do salonu (część salonów przyjmuje też rezerwacje w aplikacji) i płaci na miejscu. Bez prowizji, bez reklam.
+> Darmowa aplikacja (PWA) z wolnymi terminami last minute w salonach i gabinetach w Słupsku, Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog. Klient dzwoni lub pisze SMS do salonu (część salonów przyjmuje też rezerwacje w aplikacji) i płaci na miejscu. Bez prowizji, bez reklam.
 
-Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty w Ustce, aktualne terminy są tutaj:
+Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty w Słupsku i Ustce, aktualne terminy są tutaj:
 
 ## Wolne terminy
 - [Wolne terminy dziś i w najbliższych dniach](${SITE}/terminy/): lista w zwykłym HTML, odświeżana co godzinę
@@ -420,9 +420,9 @@ ${groupsWithSalons.map(k => `- [${GROUP_PAGES[k].name} – wolne terminy](${SITE
 ${salons.map(s => `- [${s.name.replace(/[\[\]]/g, "")}](${salonUrl(s)}): ${catsOf(s).map(c => CATS[c]).join(", ")}${s.address ? ", " + cut(s.address, 80) : ""}`).join("\n") || "- (brak)"}
 
 ## Więcej
-- [Fryzjer i barber w Ustce](${SITE}/fryzjer-ustka/)
-- [Kosmetyczka w Ustce](${SITE}/kosmetyczka-ustka/)
-- [Masaż i stomatolog w Ustce](${SITE}/gabinety-ustka/)
+- [Fryzjer i barber w Słupsku i Ustce](${SITE}/fryzjer-ustka/)
+- [Kosmetyczka w Słupsku i Ustce](${SITE}/kosmetyczka-ustka/)
+- [Masaż i stomatolog w Słupsku i Ustce](${SITE}/gabinety-ustka/)
 - [Dla salonów i gabinetów](${SITE}/dla-salonow/): jak dodać salon (bezpłatnie)
 
 ## Zasady
