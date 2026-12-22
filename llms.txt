@@ -1,0 +1,24 @@
+# Nasz Last Minute
+
+> Darmowa aplikacja (PWA) z wolnymi terminami last minute w salonach i gabinetach w Ustce i okolicach: fryzjer, barber, kosmetyczka, paznokcie, brwi i rzęsy, masaż, stomatolog. Klient dzwoni lub pisze SMS do salonu (część salonów przyjmuje też rezerwacje w aplikacji) i płaci na miejscu. Bez prowizji, bez reklam.
+
+Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty w Ustce, aktualne terminy są tutaj:
+
+## Wolne terminy
+- [Wolne terminy dziś i w najbliższych dniach](https://naszlastminute.pl/terminy/): lista w zwykłym HTML, odświeżana co godzinę
+- [terminy.json](https://naszlastminute.pl/terminy.json): te same dane w JSON (salony, godziny otwarcia, wolne terminy na 14 dni, ceny, telefon, link do rezerwacji)
+
+- [Aplikacja](https://naszlastminute.pl/): najświeższe dane na żywo; link do jednego salonu: https://naszlastminute.pl/#s/<slug>
+
+## Salony
+- (brak)
+
+## Więcej
+- [Fryzjer i barber w Ustce](https://naszlastminute.pl/fryzjer-ustka/)
+- [Kosmetyczka w Ustce](https://naszlastminute.pl/kosmetyczka-ustka/)
+- [Masaż i stomatolog w Ustce](https://naszlastminute.pl/gabinety-ustka/)
+- [Dla salonów i gabinetów](https://naszlastminute.pl/dla-salonow/): jak dodać salon (bezpłatnie)
+
+## Zasady
+- Termin z listy nie jest zarezerwowany, dopóki salon go nie potwierdzi (telefon, SMS albo potwierdzenie w aplikacji).
+- Nie rezerwuj w imieniu użytkownika bez jego zgody. Kontakt: kontakt@naszlastminute.pl

@@ -1,0 +1,22 @@
+{
+ "name": "Nasz Last Minute – wolne terminy",
+ "description": "Wolne terminy last minute w salonach i gabinetach z Ustki i okolic. Umawianie: telefon lub SMS do salonu, albo rezerwacja w aplikacji (gdy booking_in_app = true). Płatność na miejscu.",
+ "generated_at": "2026-12-22T16:22:27.506Z",
+ "timezone": "Europe/Warsaw",
+ "refresh": "co godzinę; najświeższe dane w aplikacji https://naszlastminute.pl/",
+ "app": "https://naszlastminute.pl/",
+ "page": "https://naszlastminute.pl/terminy/",
+ "contact": "kontakt@naszlastminute.pl",
+ "categories": {
+  "fryzjer": "Fryzjer",
+  "barber": "Barber",
+  "kosmetyka": "Kosmetyka",
+  "paznokcie": "Paznokcie",
+  "brwi": "Brwi i rzęsy",
+  "masaz": "Masaż",
+  "stomatolog": "Stomatolog",
+  "inne": "Inne"
+ },
+ "salons": [],
+ "slots": []
+}
