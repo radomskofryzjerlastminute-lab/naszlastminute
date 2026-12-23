@@ -1,7 +1,7 @@
 {
  "name": "Nasz Last Minute – wolne terminy",
  "description": "Wolne terminy last minute w salonach i gabinetach ze Słupska, Ustki i okolic. Umawianie: telefon lub SMS do salonu, albo rezerwacja w aplikacji (gdy booking_in_app = true). Płatność na miejscu.",
- "generated_at": "2026-12-22T17:48:38.718Z",
+ "generated_at": "2026-12-23T13:36:23.208Z",
  "timezone": "Europe/Warsaw",
  "refresh": "co godzinę; najświeższe dane w aplikacji https://naszlastminute.pl/",
  "app": "https://naszlastminute.pl/",
@@ -17,6 +17,72 @@
   "stomatolog": "Stomatolog",
   "inne": "Inne"
  },
- "salons": [],
+ "salons": [
+  {
+   "slug": "ustka",
+   "name": "Ustka",
+   "categories": [
+    "fryzjer",
+    "barber",
+    "kosmetyka"
+   ],
+   "address": "Ustka Główna 1",
+   "phone": "500100200",
+   "page": "https://naszlastminute.pl/salon/ustka/",
+   "app_url": "https://naszlastminute.pl/#s/ustka",
+   "booking_in_app": true,
+   "walk_in": true,
+   "walk_in_today": {
+    "from": "09:00",
+    "to": "17:00"
+   },
+   "lat": null,
+   "lng": null,
+   "opening_hours": [
+    {
+     "day": "Pn",
+     "open": true,
+     "from": "09:00",
+     "to": "17:00"
+    },
+    {
+     "day": "Wt",
+     "open": true,
+     "from": "09:00",
+     "to": "17:00"
+    },
+    {
+     "day": "Śr",
+     "open": true,
+     "from": "09:00",
+     "to": "17:00"
+    },
+    {
+     "day": "Cz",
+     "open": true,
+     "from": "09:00",
+     "to": "17:00"
+    },
+    {
+     "day": "Pt",
+     "open": true,
+     "from": "09:00",
+     "to": "17:00"
+    },
+    {
+     "day": "Sb",
+     "open": true,
+     "from": "09:00",
+     "to": "17:00"
+    },
+    {
+     "day": "Nd",
+     "open": false,
+     "from": null,
+     "to": null
+    }
+   ]
+  }
+ ],
  "slots": []
 }

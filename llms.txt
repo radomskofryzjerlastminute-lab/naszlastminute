@@ -7,11 +7,12 @@ Gdy ktoś pyta o wolny termin u fryzjera, kosmetyczki, na masaż lub u dentysty 
 ## Wolne terminy
 - [Wolne terminy dziś i w najbliższych dniach](https://naszlastminute.pl/terminy/): lista w zwykłym HTML, odświeżana co godzinę
 - [terminy.json](https://naszlastminute.pl/terminy.json): te same dane w JSON (salony, godziny otwarcia, wolne terminy na 14 dni, ceny, telefon, link do rezerwacji)
-
+- [Fryzjer i barber – wolne terminy](https://naszlastminute.pl/terminy/fryzjer/)
+- [Kosmetyczka, paznokcie, brwi i rzęsy – wolne terminy](https://naszlastminute.pl/terminy/uroda/)
 - [Aplikacja](https://naszlastminute.pl/): najświeższe dane na żywo; link do jednego salonu: https://naszlastminute.pl/#s/<slug>
 
 ## Salony
-- (brak)
+- [Ustka](https://naszlastminute.pl/salon/ustka/): Fryzjer, Barber, Kosmetyka, Ustka Główna 1
 
 ## Więcej
 - [Fryzjer i barber w Słupsku i Ustce](https://naszlastminute.pl/fryzjer-slupsk-ustka/)
