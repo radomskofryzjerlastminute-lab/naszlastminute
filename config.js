@@ -13,8 +13,8 @@ window.FLM_CONFIG = {
   loginDomain: "radomskofryzjerlastminute-lab.github.io",
   /* Administrator danych (pokazuje się w informacji o prywatności; puste = sekcja ukryta).
    * adminName: imię i nazwisko lub nazwa firmy; adminContact: e-mail lub telefon do spraw danych osobowych. */
-  adminName: "",
-  adminContact: "kontakt@naszlastminute.pl",
+  adminName: "kontakt@naszlastminute.pl",
+  adminContact: "",
   /* Adres e-mail do kontaktu z administratorem aplikacji (pokazuje się w Pomocy → Kontakt z administratorem). */
   contactEmail: "kontakt@naszlastminute.pl",
   /* Ochrona „nie jestem robotem” (Cloudflare Turnstile) przy logowaniu i zakładaniu kont.

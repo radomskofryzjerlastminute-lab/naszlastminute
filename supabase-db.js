@@ -21,7 +21,7 @@
   var sb = window.supabase.createClient(cfg.url, cfg.key, { auth: { persistSession: true, autoRefreshToken: true }, global: { fetch: keepFetch } });
 
   var MAP = {
-    salons: { table: "salons", cols: { name: "name", nameKey: "name_key", address: "address", phone: "phone", desc: "description", mapUrl: "map_url", placeKey: "place_key", lat: "lat", lng: "lng", hours: "hours", services: "services", approved: "approved", category: "category", logoUrl: "logo_url", closedDays: "closed_days", photos: "photos", hidden: "hidden", hideAllowed: "hide_allowed", slug: "slug", createdAt: "created_at", booking: "booking", walkin: "walkin", city: "city" } },
+    salons: { table: "salons", cols: { name: "name", nameKey: "name_key", address: "address", phone: "phone", desc: "description", mapUrl: "map_url", placeKey: "place_key", lat: "lat", lng: "lng", hours: "hours", services: "services", approved: "approved", category: "category", logoUrl: "logo_url", closedDays: "closed_days", photos: "photos", hidden: "hidden", hideAllowed: "hide_allowed", smsOff: "sms_off", slug: "slug", createdAt: "created_at", booking: "booking", walkin: "walkin", city: "city" } },
     slots:  { table: "slots",  cols: { salonId: "salon_id", date: "date", time: "time", dur: "dur", service: "service", price: "price", promo: "promo", taken: "taken", priceMode: "price_mode", promoPct: "promo_pct" } }
   };
   function toRow(m, obj) { var r = {}; Object.keys(obj).forEach(function (k) { if (m.cols[k]) r[m.cols[k]] = obj[k]; }); return r; }
@@ -132,9 +132,11 @@
 
   window.claude = { use: function (name) { return Promise.resolve(name === "db" ? DB : null); } };
 
+  /* urządzenie wyłączone z liczenia w panelu administratora (to samo ciasteczko co w licznik.js) */
+  function nieLicz() { return /(^|; )lm_nie_licz=1/.test(document.cookie); }
   /* anonimowe statystyki: tylko sumy dzienne zliczane w bazie (funkcje track_view / track_call) */
   window.FLM_STATS = {
-    view: function () { try { sb.rpc("track_view").then(function () {}, function () {}); } catch (e) {} },
+    view: function () { if (nieLicz()) return; try { sb.rpc("track_view").then(function () {}, function () {}); } catch (e) {} },
     submitRequest: async function (o) {
       var r = await sb.rpc(HOME ? "submit_salon_request" : "submit_salon_request_city", Object.assign(HOME ? {} : { p_city: CITY }, { p_name: o.name, p_address: o.address, p_phone: o.phone, p_note: o.note }));
       if (r.error) throw r.error;
@@ -143,10 +145,10 @@
       var r = await sb.rpc("report_salon", { p_salon: id });
       if (r.error) throw r.error;
     },
-    call: function (id) { try { sb.rpc("track_call", { p_salon: id }).then(function () {}, function () {}); } catch (e) {} },
-    sms: function (id) { try { sb.rpc("track_sms", { p_salon: id }).then(function () {}, function () {}); } catch (e) {} },
+    call: function (id) { if (nieLicz()) return; try { sb.rpc("track_call", { p_salon: id }).then(function () {}, function () {}); } catch (e) {} },
+    sms: function (id) { if (nieLicz()) return; try { sb.rpc("track_sms", { p_salon: id }).then(function () {}, function () {}); } catch (e) {} },
     /* flm-v159: wyświetlenia kart salonów (supabase-wyswietlenia.sql); bez tej funkcji w bazie po cichu nic */
-    seen: function (ids) { try { if (ids && ids.length) sb.rpc("track_salon_views", { p_salons: ids }).then(function () {}, function () {}); } catch (e) {} },
+    seen: function (ids) { if (nieLicz()) return; try { if (ids && ids.length) sb.rpc("track_salon_views", { p_salons: ids }).then(function () {}, function () {}); } catch (e) {} },
     callsFor: async function (id) {
       var d = new Date(); d.setDate(d.getDate() - 29);
       var from = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
@@ -176,6 +178,10 @@
   };
 
   window.FLM_ADMIN = {
+    /* zużycie klucza AI asystenta (supabase-kotek-ai-koszt.sql) */
+    ai: async function () { var r = await sb.rpc("admin_ai_uzycie"); if (r.error) throw r.error; return r.data; },
+    /* tryb asystenta: auto | mix | ai (supabase-kotek-ai-tryb.sql) */
+    aiTryb: async function (s, k) { var r = await sb.rpc("admin_ai_tryb", { p_salony: s, p_klienci: k }); if (r.error) throw r.error; return r.data; },
     isAdmin: async function () { var r = await sb.rpc("is_admin"); return !r.error && r.data === true; },
     reports: async function () {
       var r = await sb.from("salon_reports").select("salon_id,count,last_at");
@@ -363,6 +369,12 @@
     publicCounts: async function () { if (!HOME) return { d7: 0 }; return (await rpc("public_request_counts")) || { d7: 0 }; },
     decide: function (id, accept) { return rpc("salon_decide", { p_id: id, p_accept: !!accept }); },
     salonCancel: function (id) { return rpc("salon_cancel_booking", { p_id: id }); },
+    /* zmiana terminu potwierdzonej wizyty (zmiana-terminu.sql, flm-v175): ok | busy | past | invalid | closed */
+    salonMove: function (id, day, time, force) { return rpc("salon_move_booking", { p_id: id, p_date: day, p_time: time, p_force: !!force }); },
+    /* wizyty z telefonu (wizyty-telefoniczne.sql, flm-v185): ok | busy | past | invalid | name | limit | gone */
+    visits: function () { return rpc("salon_visits_list"); },
+    visitSave: function (id, day, time, dur, name, service, force) { return rpc("salon_visit_save", { p_id: id || null, p_date: day, p_time: time, p_dur: dur, p_name: name, p_service: service || null, p_force: !!force }); },
+    visitDel: function (id) { return rpc("salon_visit_del", { p_id: id }); },
     send: function (id, body) { return rpc("send_message", { p_booking: id, p_body: body }); },
     /* kontakt z administratorem (salon i klient; administrator: adminList/adminGet/adminReply) */
     contactSend: async function (body) { var st = await rpc("contact_admin_send", { p_body: body }); if (st !== "ok") throw codeErr(st); return true; },
@@ -387,6 +399,9 @@
     remindGet: function () { return rpc("my_reminder_mode"); },
     remindSet: function (mode) { return rpc("set_reminder_mode", { p_mode: mode }); }
   };
+
+  /* pomoc AI dla kotka: Edge Function „kotek-ai” (klucz jest tylko w sekretach Supabase) */
+  window.FLM_AI = async function (o) { var s = o.stan || o.rola === "klient" ? null : (await sb.auth.getSession()).data.session, r = await sb.functions.invoke("kotek-ai", { headers: { Authorization: "Bearer " + cfg.key }, body: s ? Object.assign({ token: s.access_token }, o) : o }); if (r.error) throw r.error; return r.data; };
 
   window.FLM_AUTH = {
     current: async function () { var r = await sb.auth.getSession(); return r && r.data && r.data.session ? r.data.session.user : null; },
