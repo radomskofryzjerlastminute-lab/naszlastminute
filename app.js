@@ -1786,7 +1786,7 @@
     return s||"salon";
   }
   function withCity(a){a=String(a||"").trim();return a||"Słupsk, Ustka i okolice"}
-  function hasTown(a){a=String(a||"").trim();return a.indexOf(",")>=0||!/\d/.test(a)||/(^|\s)(s[łl]upsk|ustka)$/i.test(a)}
+  function hasTown(a){a=String(a||"").trim();return a.indexOf(",")>=0||!/\d/.test(a)||/(^|\s)(s[łl]upsk|ustka)(?=[\s,]|$)/i.test(a)}
   /* tylko linki http(s) – blokada „javascript:” i podobnych */
   function safeHref(u){u=String(u||"").trim();return /^https?:\/\/[^\s"'<>]+$/i.test(u)?u:""}
   function mapLink(a){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(withCity(a))}

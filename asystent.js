@@ -513,7 +513,7 @@
   /* ================= KLIENT: szukanie terminu ================= */
   var BRAN = [["barber", /barber|\bbrod|\bwas(y|ow)\b/], ["fryzjer", /fryzj|strzyz|wlos|farbow|koloryz|balejaz|pasemk|modelow/], ["paznokcie", /paznok|hybryd|manicur|pedicur|\bzel/], ["brwi", /\bbrwi|\brzes/], ["masaz", /masaz|masow/], ["stomatolog", /stomat|dentyst|\bzab|\bzeb/], ["kosmetyka", /kosmet|depilac|makijaz|twarz|urod|henn/]];
   function miastoZ(q) { var a = norm(q), s = /\bslupsk(u|a|iem)?\b/.test(a), u = /\bust(ka|ce|ki|ke)\b/.test(a); return s === u ? null : s ? { k: "slupsk", n: "Słupsk" } : { k: "ustka", n: "Ustka" }; }
-  function wMiescie(s, m) { return !!s && new RegExp("(^| )" + m.k + "$").test(norm(s.address)); }
+  function wMiescie(s, m) { return !!s && new RegExp("(^| )" + m.k + "( |$)").test(norm(s.address)); }
   function szukaj(q) {
     var a = cyfry(bez(q)), D = dni(a), b = BRAN.filter(function (x) { return x[1].test(a); })[0], g = godziny(D.t, null), po = /\bpo\b/.test(D.t), dop = /\bdo\b|\bprzed\b/.test(D.t) && !g.od, l = A.wolne(), mia = miastoZ(q), sal = salonZ(mia ? norm(q).replace(/\b(slupsk\w*|ust(ka|ce|ki|ke))\b/g, " ") : q); if (mia) l = l.filter(function (x) { return wMiescie(A.salonId(x.salonId), mia); });
     var ur = /\burod/.test(a) && !/paznok|brwi|rzes/.test(a); if (ur) l = l.filter(function (x) { return A.kategorie(A.salonId(x.salonId)).some(function (c) { return GRP[c] === "uroda"; }); });
